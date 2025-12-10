@@ -19,3 +19,5 @@ _autosave-*
 
 # Ignores any file or directory containing 'backups' in its name
 *backups*
+
+*cache*
