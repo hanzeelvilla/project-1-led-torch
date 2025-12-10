@@ -1,0 +1,21 @@
+# Temporary and Lock Files (KiCad)
+# ---------------------------------------------
+# Ignores all files ending in .lck (e.g. ~file.kicad_pcb.lck)
+*.lck
+
+# Ignores autosave files that start and end with # (e.g. #autosaved_file#)
+\#*#
+
+# Ignores autosave files starting with _autosave-
+_autosave-*
+
+# Local/user design preference file (regenerable)
+*.kicad_prl
+
+# Output and Backup Directories
+# ---------------------------------------------
+# Ignores any file or directory containing 'gerber' in its name
+*gerber*
+
+# Ignores any file or directory containing 'backups' in its name
+*backups*
